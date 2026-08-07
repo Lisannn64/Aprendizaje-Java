@@ -1,2 +1,3 @@
 # Aprendizaje-Java
-Curso de introducción a java con foco a Herencia, POO, Polymorphism, entre otros temas importantes
+Curso intensivo de Java en 2 semanas, cubriendo los fundamentos de la programación orientada a objetos: abstracción, clases, herencia, polimorfismo, excepciones y más.
+
